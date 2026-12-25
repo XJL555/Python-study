@@ -59,6 +59,6 @@ def use_bit():
 
 # use_sum()
 # use_compare()
-# use_logic()
+use_logic()
 # use_logic2()
-use_bit()
+# use_bit()

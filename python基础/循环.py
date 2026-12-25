@@ -25,7 +25,7 @@ def use_continue():
 
         if i % 2 == 1:
             i += 1
-            continue
+            continue #跳出本轮循环
         result += i
 
         # 处理计数器
@@ -44,7 +44,7 @@ def use_break():
     while i <= 100:
 
         if result > 2000:
-            break
+            break #跳出本次循环
         result += i
 
         # 处理计数器
@@ -57,8 +57,17 @@ def use_print():
     print('world', end=' ')  # 带有一个空格
     print('howareyou')
 
+def use_for():
+    for i in range(10): # i依次从0取到9
+        if i == 15:
+            print('i is 15')
+            break
+        else:
+            print('i')
+
 if __name__ == '__main__':
-    use_while1()
-    use_continue()
-    use_break()
-    use_print()
+    # use_while1()
+    # use_continue()
+    # use_break()
+    # use_print()
+    use_for()

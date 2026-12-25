@@ -1,6 +1,6 @@
 # 作者：XJL
 # 2026年03月18日19时55分45
-import random
+import random #导入随机数
 def use_if():
     # 1. 定义年龄变量
     age = 16
